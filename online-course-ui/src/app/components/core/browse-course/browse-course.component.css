@@ -1,0 +1,207 @@
+/* General Styles */
+.courses-page {
+  margin: 20px auto; /* Center the content */
+  padding: 20px 16px;
+  background-color: #f8f9fa;
+  max-width: 1200px; /* Limit the maximum width */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #2c3e50;
+}
+
+.page-header {
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.page-header h1 {
+  font-size: 2.8rem;
+  margin-bottom: 12px;
+  font-weight: 700;
+  color: #23272f;
+  letter-spacing: 0.02em;
+}
+
+.page-header p {
+  font-size: 1.25rem;
+  color: #667085;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+
+/* Course List Styles */
+.course-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 24px;
+  padding: 0 12px;
+}
+
+.course-card {
+  background-color: #fff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(44, 62, 80, 0.08);
+  display: flex;
+  flex-direction: column; /* Image on top, content below */
+  transition: box-shadow 0.3s ease, transform 0.25s ease;
+  cursor: default;
+  min-height: 430px; /* Uniform card height for better grid balance */
+}
+
+.course-card:hover {
+  box-shadow: 0 20px 30px rgba(44, 62, 80, 0.13);
+  transform: translateY(-6px) scale(1.03);
+}
+
+/* Course Image */
+.course-image {
+  height: 210px; /* Slightly taller image */
+  overflow: hidden;
+  position: relative;
+}
+
+.course-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Fill container */
+  position: absolute;
+  top: 0;
+  left: 0;
+  transition: transform 0.3s ease;
+}
+
+.course-card:hover .course-image img {
+  transform: scale(1.05);
+}
+
+/* Content Area */
+.course-content {
+  padding: 24px 20px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 220px;
+}
+
+.course-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.course-header h2 {
+  margin: 0;
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: #23272f;
+  letter-spacing: 0.015em;
+}
+
+.course-header .price {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #158ded; /* Adjusted to your blue accent */
+}
+
+/* Description */
+.description {
+  font-size: 1.05rem;
+  color: #667085;
+  margin-bottom: 18px;
+  cursor: pointer;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis; /* Truncate overflow text */
+  max-height: 50px;
+}
+
+/* Course Details */
+.course-details {
+  margin-bottom: 18px;
+}
+
+.course-details span {
+  display: block;
+  font-size: 0.9rem;
+  color: #23272f;
+  margin-bottom: 7px;
+}
+
+.course-details .rating {
+  font-weight: 700;
+}
+
+/* Button - Orange Accent */
+.btn-primary {
+  background: linear-gradient(90deg, #ff9900 0%, #ffb347 100%);
+  color: #fff;
+  border: none;
+  border-radius: 28px;
+  padding: 14px 40px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  text-align: center;
+  box-shadow: 0 4px 14px rgba(255, 170, 44, 0.25);
+  transition: background 0.25s ease, box-shadow 0.25s ease, transform 0.15s ease;
+  display: inline-block;
+  white-space: nowrap;
+  user-select: none;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background: linear-gradient(90deg, #fa8200 0%, #ffb347 100%);
+  box-shadow: 0 8px 24px rgba(255, 170, 44, 0.38);
+  transform: translateY(-3px) scale(1.06);
+  color: #fff;
+}
+
+/* No courses message */
+.no-courses-message {
+  margin: 32px 20px;
+  padding: 22px 28px;
+  background-color: #f8d7da;
+  border: 1px solid #f5c6cb;
+  border-radius: 8px;
+  color: #721c24;
+  font-weight: 600;
+  font-size: 1.1rem;
+  text-align: center;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .course-list {
+    grid-template-columns: 1fr 1fr;
+    padding: 0 10px;
+  }
+  .course-card {
+    min-height: 400px;
+  }
+}
+
+@media (max-width: 480px) {
+  .course-list {
+    grid-template-columns: 1fr;
+    padding: 0 8px;
+  }
+  .page-header h1 {
+    font-size: 2rem;
+  }
+  .page-header p {
+    font-size: 1rem;
+  }
+  .course-card {
+    min-height: 380px;
+  }
+  .btn-primary {
+    padding: 12px 32px;
+    font-size: 1rem;
+  }
+}

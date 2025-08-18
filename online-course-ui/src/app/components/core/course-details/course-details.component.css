@@ -1,0 +1,144 @@
+/* Global Styles */
+body {
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #121212; /* Dark black for body text */
+  background: #f8f9fc;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+/* Card Styles */
+.card {
+  border-radius: 10px;
+  border: none;
+  background-color: #fff;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  transition: box-shadow 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+}
+
+.card-body {
+  padding: 1.5rem;
+}
+
+/* Title Section */
+.course-title .card-body {
+  background: linear-gradient(to right, #003366, #b3cde0);
+  color: #fff;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+}
+
+.course-title h1 {
+  font-size: 2rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin: 0;
+}
+
+/* Meta Section */
+.meta-heading {
+  font-size: 1.5rem;
+  color: #ff9900; /* Orange accent */
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.course-meta {
+  background-color: #f8f9fa;
+  border-radius: 10px;
+  margin-bottom: 1.5rem;
+}
+
+.course-meta p {
+  margin-bottom: 0.5rem;
+  color: #121212;
+}
+
+/* Description Section */
+.description-heading {
+  font-size: 1.5rem;
+  color: #ff9900; /* Orange accent */
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+/* Sessions Section */
+.session-heading {
+  font-size: 1.5rem;
+  color: #ff9900; /* Orange accent */
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+/* Reviews Section */
+.review-heading {
+  font-size: 1.5rem;
+  color: #ff9900; /* Orange accent */
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+.review-item {
+  margin-bottom: 1.5rem;
+  padding-bottom: 1.2rem;
+  border-bottom: 1px solid #e9ecef;
+  color: #121212;
+}
+
+.no-reviews {
+  padding: 15px;
+  font-size: 1.2rem;
+  color: #555;
+  text-align: center;
+}
+
+/* Rating Star Color */
+.rating {
+  color: #ffcc00;
+  font-weight: 700;
+}
+
+/* Card Body Paragraphs */
+.card-body p {
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+/* Team / Instructor Images */
+.team-img,
+.thumbnail-img,
+.instructor-img {
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto;
+}
+
+/* Thumbnail Image */
+.thumbnail-img {
+  width: 100%;
+  height: auto;
+  max-height: 720px;
+  border-radius: 10px;
+}
+
+/* Instructor Image - Circle Shape */
+.instructor-img {
+  width: 150px;
+  height: 150px;
+  border: 2px solid #ff9900; /* Subtle orange border */
+  margin-bottom: 1rem;
+}
+
+/* Responsive adjustments */
+@media (min-width: 768px) {
+  .instructor-img {
+    width: 120px;
+    height: 120px;
+  }
+}

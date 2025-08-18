@@ -1,0 +1,108 @@
+/* Navbar Base */
+.navbar {
+  background-color: #ffffff; /* white background */
+  border-bottom: 1px solid #eee; /* subtle bottom border */
+  padding: 0.5rem 1.6rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Brand styling */
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.35rem;
+  color: #ff8800; /* bright orange */
+  letter-spacing: 0.05em;
+}
+
+.navbar-brand:hover,
+.navbar-brand:focus {
+  color: #cc6e00; /* darker orange on hover/focus */
+  text-decoration: none;
+}
+
+/* Nav links */
+.navbar-nav .nav-link {
+  color: #444444;
+  font-weight: 500;
+  font-size: 1rem;
+  margin-right: 0.5rem;
+  padding: 0.4rem 0.75rem;
+  transition: color 0.2s ease, background-color 0.2s ease;
+  border-radius: 4px;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: #ff8800;
+  background-color: #fff7e6; /* very light orange background */
+}
+
+/* Dropdown menu styling */
+.dropdown-menu {
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.dropdown-item:hover,
+.dropdown-item:focus {
+  background-color: #fff3d6; /* soft orange highlight */
+  color: #ff8800;
+}
+
+/* Search bar */
+/* Container spacing, if needed */
+form.d-flex {
+  max-width: 400px; /* Limit width for better form control layout */
+}
+
+/* Input field enhancements */
+form.d-flex input[type="search"] {
+  border-radius: 0.25rem;
+  transition: box-shadow 0.3s ease;
+}
+
+form.d-flex input[type="search"]:focus {
+  box-shadow: 0 0 5px rgba(255, 136, 0, 0.6); /* Orange glow on focus */
+  border-color: #ff8800;
+  outline: none;
+}
+
+/* Search button hover */
+form.d-flex button.btn-outline-success:hover {
+  background-color: #ff8800; /* bright orange */
+  color: #fff;
+  border-color: #ff8800;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Login link hover effect */
+a.btn-link:hover {
+  text-decoration: underline;
+  color: #ff8800; /* orange */
+}
+
+/* Sign Up button hover effect (boost contrast) */
+a.btn-primary:hover {
+  background-color: #cc6e00; /* darker orange */
+  border-color: #b36100;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Responsive tweaks - optional */
+@media (max-width: 991.98px) {
+  form.d-flex {
+    margin-top: 0.5rem;
+    width: 100%;
+  }
+
+  form.d-flex input.form-control {
+    max-width: 100%;
+  }
+
+  .d-flex.align-items-center.gap-2 {
+    width: 100%;
+    justify-content: flex-start;
+    margin-top: 0.7rem;
+  }
+}

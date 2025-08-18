@@ -1,0 +1,53 @@
+<nav class="navbar navbar-expand-lg bg-body-tertiary border-bottom">
+  <div class="container-fluid">
+    <!-- Logo / Brand -->
+    <a class="navbar-brand fw-bold" routerLinkActive="active"
+       [routerLinkActiveOptions]="{ exact: true }" routerLink="/">LearnUp</a>
+    <!-- Toggler for mobile view -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+      aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <!-- Navbar content -->
+    <div class="collapse navbar-collapse" id="navbarNavDropdown">
+      <!-- Left-aligned nav links -->
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <li class="nav-item"><a class="nav-link" routerLinkActive="active"
+       [routerLinkActiveOptions]="{ exact: true }" routerLink="/">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/category" routerLinkActive="active">Category</a>
+        </li>
+          <li class="nav-item">
+          <a class="nav-link" routerLinkActive="active" routerLink="/price">Plans & Pricing</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/contact-us" routerLinkActive="active">Contact Us</a>
+        </li>
+        
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/about-us" routerLinkActive="active" >About</a>
+        </li>
+      </ul>
+      <!-- Search bar -->
+<form class="d-flex me-3" role="search" aria-label="Course search form">
+  <input
+    class="form-control me-2"
+    type="search"
+    name="query"
+    placeholder="Search courses"
+    aria-label="Search courses"
+    required
+  />
+  <button class="btn btn-outline-success" type="submit">Search</button>
+</form>
+
+<!-- Login & Sign Up Buttons -->
+<div class="d-flex align-items-center gap-2">
+  <a href="#" class="btn btn-link p-0 text-decoration-none" role="button" aria-label="Login to your account">Login</a>
+  <a href="#" class="btn btn-primary" role="button" aria-label="Sign up for a new account">Sign Up</a>
+        </div>
+    </div>
+  </div>
+</nav>

@@ -1,0 +1,180 @@
+
+<div>
+    <div class="text-content">
+        <h2>All the Skills You Need in One Place</h2>
+        <h5><small>critical skills to technical topics, LearnUp by Akash
+                supports your professional development.</small> </h5>
+    </div>
+<!-- Full-Width List View -->
+<div *ngIf="viewType === 'list'" class="list-container">
+  <div class="list-item">
+    <div class="item-info">
+      <h5>All Courses</h5>
+      <p>Take a look at various courses available to enroll, learn and succeed career.</p>
+    </div>
+    <a [routerLink]="['/course/browse']" class="btn btn-primary">Explore</a>
+  </div>
+  <div *ngFor="let category of categories" class="list-item">
+    <div class="item-info">
+      <h5>{{ category.categoryName }}</h5>
+      <p>{{ category.description }}</p>
+    </div>
+    <a [routerLink]="['/course/category', category.categoryId]" class="btn btn-primary">Explore</a>
+  </div>
+</div>
+
+
+<!-- Horizontal Tab View -->
+<div *ngIf="viewType === 'tabs'" class="carousel-container">
+    <div class=" card category-card">
+        <div class="card-title">
+            <i class="bi bi-bookmark-fill me-2"></i>All Courses</div>
+        <div class="card-text">Take a look at various courses available to
+            enroll, learn and succeed career.</div>
+        <a [routerLink]="['/course/browse']" class=" btn btn-primary">Explore</a>
+    </div>
+    <div *ngFor="let category of categories" class="card category-card">
+        <div class="category-body">
+            <div class="card-title">
+                <i
+                    class="bi bi-bookmark-fill me-2"></i>{{category.categoryName}}</div>
+            <div class="card-text">{{category.description}}</div>
+            <div>
+                <a [routerLink]="['/course/category', category.categoryId]" class="btn btn-primary">Explore</a>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- <body>
+    <main class="categories-container">
+        <h1 class="main-heading">Explore Categories</h1>
+        <p class="intro-text">
+            Discover a variety of in-demand categories to kickstart or advance your career. LearnUp offers expert-led courses across technology, management, creativity, professional growth, and more. Find your interest and start learning!
+        </p>
+        <section class="categories-grid">
+
+            <article class="category-card">
+                <h2>ChatGPT & AI</h2>
+                <p>Delve into the fast-evolving world of artificial intelligence and conversational AI with practical courses on ChatGPT, prompt engineering, GPT applications, and ethical considerations.</p>
+                <span class="count">7 courses</span>
+            </article>
+            <article class="category-card">
+                <h2>Data Science</h2>
+                <p>Master data analysis, visualization, and machine learning with real-world projects. Courses cover Python, statistics, predictive modeling, and the latest data technology tools.</p>
+                <span class="count">20 courses</span>
+            </article>
+            <article class="category-card">
+                <h2>Technology</h2>
+                <p>Stay ahead in the tech landscape—explore foundational and advanced topics including software development, IoT, cloud infrastructure, and emerging tech innovations.</p>
+                <span class="count">33 courses</span>
+            </article>
+            <article class="category-card">
+                <h2>Management</h2>
+                <p>Gain essential leadership, project, and operations management skills. Courses include agile/project management, strategic decision-making, and team leadership essentials.</p>
+                <span class="count">31 courses</span>
+            </article>
+            <article class="category-card">
+                <h2>Marketing</h2>
+                <p>Become a marketing pro with in-depth courses on digital marketing, branding, content strategy, SEO, analytics, and campaign management for varied industries.</p>
+                <span class="count">15 courses</span>
+            </article>
+            <article class="category-card">
+                <h2>Career Planning</h2>
+                <p>Chart your career path confidently with resume building, interview skills, job search strategies, and techniques for long-term professional success.</p>
+                <span class="count">8 courses</span>
+            </article>
+            <article class="category-card">
+                <h2>Soft Skills</h2>
+                <p>Hone communication, teamwork, critical thinking, and emotional intelligence to stand out and excel in any professional environment.</p>
+                <span class="count">6 courses</span>
+            </article>
+            <article class="category-card">
+                <h2>Law</h2>
+                <p>Build legal awareness, corporate compliance, and fundamental legal skills relevant to business and daily life. Suitable for non-lawyers too!</p>
+                <span class="count">5 courses</span>
+            </article>
+            <article class="category-card">
+                <h2>Study Abroad</h2>
+                <p>Prepare for international education with application tips, visa guidance, scholarship advice, and cultural preparation for studying in top global destinations.</p>
+                <span class="count">7 courses</span>
+            </article>
+            <article class="category-card">
+                <h2>Finance</h2>
+                <p>Become financially savvy! Topics include financial planning, investment basics, stock markets, fintech, and personal finance best practices.</p>
+                <span class="count">12 courses</span>
+            </article>
+            <article class="category-card">
+                <h2>Programming</h2>
+                <p>Learn programming from scratch to advanced. Master Python, Java, C++, web development, and software design principles with hands-on coding exercises.</p>
+                <span class="count">25 courses</span>
+            </article>
+            <article class="category-card">
+                <h2>Design</h2>
+                <p>Fuel your creativity through courses on UI/UX, graphic design, animation, and product design using industry tools like Figma, Adobe, and more.</p>
+                <span class="count">18 courses</span>
+            </article>
+            <article class="category-card">
+                <h2>Healthcare</h2>
+                <p>Explore medical fundamentals, public health, digital health, and healthcare management to prepare for a role in the growing healthcare sector.</p>
+                <span class="count">9 courses</span>
+            </article>
+            <article class="category-card">
+                <h2>Education</h2>
+                <p>Advance your teaching skills, educational technology knowledge, and curriculum design to succeed as a 21st-century educator.</p>
+                <span class="count">14 courses</span>
+            </article>
+            <article class="category-card">
+                <h2>Entrepreneurship</h2>
+                <p>Build your startup toolkit! Learn about business models, fundraising, scaling operations, and entrepreneurial mindset from experienced founders.</p>
+                <span class="count">11 courses</span>
+            </article>
+            <article class="category-card">
+                <h2>Productivity</h2>
+                <p>Boost your performance and time management with courses in productivity tools, routines, and personal efficiency systems.</p>
+                <span class="count">10 courses</span>
+            </article>
+            <article class="category-card">
+                <h2>Languages</h2>
+                <p>Open new worlds linguistically! Get started or advance in English or foreign languages through interactive lessons and real-life practice.</p>
+                <span class="count">7 courses</span>
+            </article>
+            <article class="category-card">
+                <h2>Personal Development</h2>
+                <p>Grow personally and professionally. Learn about self-confidence, public speaking, mental well-being, and goal-setting strategies.</p>
+                <span class="count">13 courses</span>
+            </article>
+            <article class="category-card">
+                <h2>Cybersecurity</h2>
+                <p>Protect digital assets and online presence by learning the essentials of cybersecurity, ethical hacking, and safe internet practices.</p>
+                <span class="count">6 courses</span>
+            </article>
+            <article class="category-card">
+                <h2>Cloud Computing</h2>
+                <p>Master the cloud! Courses cover AWS, Azure, GCP, cloud architecture, deployment, and scaling for developers and IT professionals.</p>
+                <span class="count">8 courses</span>
+            </article>
+        </section>
+    </main>
+</body> -->
